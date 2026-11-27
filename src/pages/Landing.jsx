@@ -6,8 +6,8 @@ import {
   AlertTriangle, Database, GitBranch,
 } from 'lucide-react'
 
-const DISPLAY = "'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif"
-const BODY = "'Segoe UI Variable Text','Segoe UI',system-ui,sans-serif"
+const DISPLAY = "'General Sans','Space Grotesk','Segoe UI',sans-serif"
+const BODY = "'General Sans','Segoe UI Variable Text','Segoe UI',sans-serif"
 const MONO = "'JetBrains Mono',monospace"
 
 const INK = '#0e1726'
