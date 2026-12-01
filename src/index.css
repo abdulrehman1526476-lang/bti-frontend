@@ -61,6 +61,14 @@
     box-shadow: var(--shadow-card);
   }
 
+  .card-hover {
+    transition: border-color .15s ease, box-shadow .15s ease;
+  }
+  .card-hover:hover {
+    border-color: var(--border-strong);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.42);
+  }
+
   .btn {
     @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded text-sm font-medium transition-all duration-150 disabled:opacity-40 disabled:cursor-not-allowed;
     min-height: 40px;

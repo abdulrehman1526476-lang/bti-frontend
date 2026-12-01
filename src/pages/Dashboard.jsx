@@ -126,7 +126,7 @@ export default function Dashboard() {
       {/* ── KPI row ── */}
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-4">
         {kpis.map(k => (
-          <div key={k.label} className="bg-bg-900 rounded-md px-4 py-3.5" style={{ border: '1px solid #3d3d3d', boxShadow: CARD_SHADOW }}>
+          <div key={k.label} className="card-hover bg-bg-900 rounded-md border border-border px-4 py-3.5" style={{ boxShadow: CARD_SHADOW }}>
             <div className="flex items-center gap-2 mb-2">
               <k.icon size={14} style={{ color: '#adadad' }} />
               <span className="text-[11px] font-semibold text-text-secondary truncate">{k.label}</span>

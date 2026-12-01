@@ -3,7 +3,7 @@ import { CARD_SHADOW } from '../../utils/ui'
 
 export function Card({ icon: Icon, iconColor = '#adadad', title, right, children, bodyClass = 'px-5 py-4', className = '' }) {
   return (
-    <div className={`bg-bg-900 border border-border rounded-md overflow-hidden ${className}`} style={{ boxShadow: CARD_SHADOW }}>
+    <div className={`card-hover bg-bg-900 border border-border rounded-md overflow-hidden ${className}`} style={{ boxShadow: CARD_SHADOW }}>
       {title && (
         <div className="flex items-center gap-2 px-5 py-3.5 flex-wrap" style={{ borderBottom: '1px solid var(--border)' }}>
           {Icon && <Icon size={13} style={{ color: iconColor }} />}
@@ -18,7 +18,7 @@ export function Card({ icon: Icon, iconColor = '#adadad', title, right, children
 
 export function StatTile({ label, value, sub, color = '#ffffff', loading }) {
   return (
-    <div className="bg-bg-900 border border-border rounded-md px-4 py-3.5" style={{ boxShadow: CARD_SHADOW }}>
+    <div className="card-hover bg-bg-900 border border-border rounded-md px-4 py-3.5" style={{ boxShadow: CARD_SHADOW }}>
       <p className="text-xs font-semibold" style={{ color: '#adadad' }}>{label}</p>
       <p className="font-mono text-2xl font-medium leading-tight mt-1" style={{ color }}>{loading ? '…' : value}</p>
       {sub && <p className="text-[11px] truncate mt-0.5" style={{ color: '#9a9a9a' }}>{sub}</p>}
